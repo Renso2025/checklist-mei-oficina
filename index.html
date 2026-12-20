@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checklist para abrir seu MEI</title>
+<style>
+:root{--azul:#0f4c5c;--azul2:#1b6b7e;--laranja:#e36414;--fundo:#f4f7f8;--card:#fff;--txt:#1d2b30;--mut:#5a6b72;--borda:#d5e0e3;--ok:#2e8b57;--aviso:#fff4e5}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fundo);color:var(--txt);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 48px}
+header{background:var(--azul);color:#fff;padding:22px 16px 18px;border-bottom:5px solid var(--laranja)}
+header .in{max-width:720px;margin:0 auto}
+h1{margin:0;font-size:1.6rem;line-height:1.2}
+.sub{margin:4px 0 0;color:#ffd2b0;font-weight:600;font-size:1.05rem}
+.prog{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--borda);padding:10px 16px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.prog .in{max-width:720px;margin:0 auto}
+.prog strong{font-size:.98rem}
+.bar{height:12px;background:#e3ecee;border-radius:8px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--laranja),#f48c3c);transition:width .25s}
+.intro{margin:16px 0;color:var(--mut)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+button{font:inherit;font-weight:700;border-radius:10px;padding:12px 16px;border:2px solid var(--azul);background:#fff;color:var(--azul);cursor:pointer;min-height:48px}
+button.p{background:var(--azul);color:#fff}
+.aviso{background:var(--aviso);border:2px solid var(--laranja);border-radius:14px;padding:14px 16px;margin:16px 0}
+.aviso h2{margin:0 0 6px;font-size:1.15rem;color:#a64300}
+.aviso p{margin:6px 0}
+section{background:var(--card);border:1px solid var(--borda);border-radius:14px;margin:16px 0;padding:14px 12px}
+section h2{margin:0 0 4px;font-size:1.2rem;color:var(--azul)}
+section h2 span{display:inline-block;background:var(--laranja);color:#fff;border-radius:50%;width:28px;height:28px;text-align:center;line-height:28px;font-size:.95rem;margin-right:8px}
+.nota{color:var(--mut);font-size:.95rem;margin:4px 0 8px}
+label.it{display:flex;gap:12px;align-items:flex-start;padding:12px 6px;border-top:1px solid #edf2f3;cursor:pointer}
+label.it input{appearance:none;-webkit-appearance:none;flex:0 0 28px;width:28px;height:28px;border:3px solid var(--azul2);border-radius:8px;background:#fff;margin:2px 0 0;position:relative;cursor:pointer}
+label.it input:checked{background:var(--ok);border-color:var(--ok)}
+label.it input:checked::after{content:"";position:absolute;left:7px;top:2px;width:7px;height:14px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+label.it .t{min-width:0;overflow-wrap:anywhere}
+label.it input:checked + .t{color:var(--mut)}
+.t b{color:var(--azul)}
+a{color:#0b5fa5;font-weight:600}
+.link{display:inline-block;margin:6px 0 2px;background:var(--laranja);color:#fff!important;text-decoration:none;padding:10px 14px;border-radius:10px}
+.fim{background:var(--azul);color:#fff;border-radius:14px;padding:16px;margin:16px 0}
+.fim h2{margin:0 0 6px;font-size:1.15rem}
+.fim p{margin:6px 0}
+.fonte{font-size:.85rem;color:var(--mut);margin-top:18px}
+.parabens{display:none;background:#e6f6ec;border:2px solid var(--ok);border-radius:12px;padding:12px;margin:12px 0;font-weight:700;color:#1d6b40}
+@media print{
+ body{background:#fff;font-size:12pt}
+ .prog,.tools,.link{display:none!important}
+ header{background:#fff;color:#000;border-bottom:3px solid #000}
+ .sub{color:#333}
+ section,.aviso,.fim{break-inside:avoid;border:1px solid #888;background:#fff;color:#000}
+ .fim h2,section h2{color:#000}
+ label.it input{appearance:auto;-webkit-appearance:checkbox;width:16px;height:16px;border:1px solid #000;flex:0 0 16px}
+ label.it input:checked::after{display:none}
+ a{color:#000;font-weight:400}
+}
+</style>
+</head>
+<body>
+<header><div class="in"><h1>Checklist para abrir seu MEI</h1><p class="sub">Oficina mecânica</p></div></header>
+<div class="prog"><div class="in"><strong id="ptxt">0 de 0 concluídos</strong><div class="bar" role="progressbar" aria-label="Progresso"><i id="pbar"></i></div></div></div>
+<main class="wrap">
+<p class="intro">Toque nas caixinhas conforme for fazendo cada passo. Suas marcações ficam guardadas neste aparelho. Os valores e regras abaixo valem para 2026 e podem mudar: na dúvida, confira no Portal do Empreendedor.</p>
+<div class="tools"><button class="p" id="imp" type="button">Imprimir / salvar PDF</button><button id="rec" type="button">Recomeçar</button></div>
+
+<div class="aviso" role="note">
+<h2>Atenção: leia antes de começar</h2>
+<p>O MEI aberto no nome da esposa precisa <b>refletir a realidade</b>. Ela passa a ser a responsável legal pela empresa: dívidas, impostos e obrigações ficam no CPF dela.</p>
+<p>O ideal é que ela participe do negócio de verdade. Se o marido trabalha na oficina, existem formas corretas: ele pode ser o <b>empregado registrado</b> do MEI (o MEI pode ter 1 empregado), ou <b>cada um abrir o seu próprio MEI</b>, se os dois puderem.</p>
+<p>Antes de decidir, vale conversar com um <b>contador</b>. Muitas prefeituras e o Sebrae também orientam de graça.</p>
+</div>
+
+<div id="root"></div>
+
+<div class="parabens" id="parab">Parabéns! Você concluiu todos os itens.</div>
+
+<div class="fim">
+<h2>Dúvidas? Fale com quem te enviou este checklist</h2>
+<p>Se travar em algum passo, mande uma mensagem para a pessoa que te passou esta página. Diga em qual item você parou.</p>
+</div>
+<p class="fonte">Fontes consultadas: Portal do Empreendedor (gov.br/mei), Sebrae, Agência Brasil e Contabeis. Valores de 2026: salário mínimo R$ 1.621, DAS de R$ 82,05 (comércio), R$ 86,05 (serviços) ou R$ 87,05 (comércio e serviços). Este material é um guia simples e não substitui um contador.</p>
+</main>
+
+<script>
+var SECOES=[
+{t:"Antes de começar",n:"Confirme se a esposa pode ser MEI.",i:[
+ "Ela tem <b>18 anos ou mais</b> (ou é menor emancipada).",
+ "Ela <b>não é sócia, titular ou administradora</b> de outra empresa.",
+ "Ela <b>não é servidora pública federal</b> em atividade (servidor estadual ou municipal depende da lei do local: confira).",
+ "Entendemos que o <b>limite de faturamento é R$ 81 mil por ano</b> (média de R$ 6.750 por mês), somando todas as atividades.",
+ "Sabemos que o MEI pode ter <b>no máximo 1 empregado</b>.",
+ "Se ela recebe <b>Bolsa Família, BPC ou seguro-desemprego</b>, conferimos antes as regras do benefício. Ter MEI não corta o Bolsa Família automaticamente, mas a renda da família é reavaliada. Em outros benefícios (BPC, seguro-desemprego), abrir MEI pode afetar o pagamento.",
+ "Se ela tem <b>carteira assinada</b>, em geral pode abrir MEI, mas conferimos se o contrato não proíbe outra atividade."
+]},
+{t:"Documentos e dados da esposa",n:"Deixe tudo separado antes de entrar no site.",i:[
+ "<b>CPF</b> dela.",
+ "<b>RG</b> (ou outro documento oficial com foto).",
+ "<b>Título de eleitor</b> (número) <b>ou</b> o número do recibo da última declaração do Imposto de Renda, se ela declarou.",
+ "<b>Endereço da oficina</b> completo (rua, número, bairro, CEP).",
+ "<b>Endereço residencial</b> dela completo.",
+ "<b>Telefone</b> celular dela, que receba mensagens.",
+ "<b>E-mail</b> dela, que ela consiga abrir.",
+ "<b>Conta gov.br</b> dela criada. Para abrir o MEI costuma ser pedido nível <b>prata ou ouro</b> (confira no Portal). Para subir de nível, use o app gov.br com reconhecimento facial."
+]},
+{t:"Escolha das atividades",n:"A principal é a que mais vai render. Confira o código exato no Portal do Empreendedor, pois a lista é atualizada.",i:[
+ "<b>Principal:</b> Mecânico(a) de veículos (CNAE 4520-0/01), serviço.",
+ "Se fizer: <b>Eletricista de automóveis</b> (4520-0/03).",
+ "Se fizer: <b>Funileiro(a) / lanterneiro(a)</b> e <b>pintor(a) de automóveis</b> (4520-0/02).",
+ "Se fizer: <b>Lavador(a) e polidor(a) de carro</b> (4520-0/05). Troca de óleo e lubrificação costumam ficar nesse grupo: confirme no Portal.",
+ "Se fizer: <b>Borracheiro(a)</b> (4520-0/06).",
+ "Se fizer: <b>Instalador(a) de acessórios automotivos</b> (4520-0/07) e <b>capoteiro(a)</b> (4520-0/08).",
+ "Se vender: <b>comerciante de peças e acessórios</b> novos ou usados (4530-7/03 e 4530-7/04) e de pneus (4530-7/05). Vender peça é comércio.",
+ "Conferi que o que pretendo fazer <b>está na lista do MEI</b>. O que não estiver (ex.: guincho, alinhamento de pneus), perguntar ao contador.",
+ "Escolhi só as atividades que realmente vou fazer (1 principal e as demais secundárias)."
+]},
+{t:"Abrir no Portal do Empreendedor",n:"É de graça. Desconfie de quem cobrar para abrir MEI.",l:["Abrir o Portal do Empreendedor","https://www.gov.br/mei"],i:[
+ "Entrei em <a href=\"https://www.gov.br/mei\" target=\"_blank\" rel=\"noopener\">gov.br/mei</a> e cliquei em <b>Quero ser MEI</b>.",
+ "Entrei com a <b>conta gov.br da esposa</b> (CPF e senha).",
+ "Conferi e preenchi os <b>dados pessoais</b> dela (CPF, RG, título ou recibo do IR, telefone, e-mail).",
+ "Preenchi o <b>endereço da oficina</b> e o endereço residencial.",
+ "Escolhi a <b>ocupação principal</b> e as <b>secundárias</b>.",
+ "Li as declarações, confirmei e finalizei.",
+ "Baixei e guardei o <b>CCMEI</b> (Certificado do MEI) em PDF. Nele estão o CNPJ e a inscrição."
+]},
+{t:"Depois de abrir",n:"Faça logo, nos primeiros dias.",i:[
+ "Salvei o <b>CNPJ</b> e o <b>CCMEI</b> no celular e imprimi uma cópia.",
+ "Perguntei na <b>prefeitura</b> (Itaguaí/RJ ou o município da oficina) se precisa de <b>alvará e licença de funcionamento</b> e quais as exigências do local (bombeiros, vigilância, meio ambiente).",
+ "Abri uma <b>conta bancária PJ</b> (conta da empresa) para separar o dinheiro da oficina do dinheiro da casa.",
+ "Aprendi a emitir <b>nota fiscal de serviço (NFS-e nacional)</b> pelo portal ou app da NFS-e. Para empresas ela é obrigatória; para pessoa física, emita se o cliente pedir. As regras podem endurecer em 2027: confirme com o contador.",
+ "Vou pagar o <b>DAS todo mês</b>, até o dia 20. Em 2026: R$ 86,05 (serviços) ou R$ 87,05 (serviços e comércio). Paga-se mesmo em mês sem faturamento.",
+ "Coloquei um <b>lembrete no celular</b> para o dia 20 de cada mês.",
+ "Vou entregar a <b>declaração anual DASN-SIMEI até 31 de maio</b> de cada ano.",
+ "Criei uma <b>planilha ou caderno</b> para anotar todo o faturamento do mês e guardar notas e recibos.",
+ "Fico de olho: se o faturamento chegar perto de R$ 81 mil no ano, procurar o contador."
+]},
+{t:"Cuidados da oficina",n:"Oficina tem regras extras. Vale conferir com a prefeitura.",i:[
+ "<b>Óleo usado</b> e filtros: guardar em recipiente fechado e entregar a coletor autorizado. Nunca jogar no ralo ou no chão.",
+ "<b>Baterias, pneus, peças trocadas e embalagens</b>: levar a pontos de coleta ou devolver ao fornecedor. Guardar comprovante, se houver.",
+ "Perguntei na prefeitura se a oficina precisa de <b>licença ambiental</b> ou outra autorização.",
+ "A <b>placa, fachada, cartão e redes sociais</b> da oficina devem trazer o nome da empresa dela e o CNPJ.",
+ "Uso <b>equipamentos de proteção</b> (luvas, óculos, calçado) e mantenho extintor e local organizados."
+]},
+{t:"Conversa com o contador",n:"Recomendado para quem nunca abriu empresa.",i:[
+ "Vamos conversar com um <b>contador</b> sobre quem trabalha na oficina, como registrar o marido e o que é melhor para a família.",
+ "Entendemos que o <b>CPF da esposa responde</b> pela empresa (impostos e dívidas)."
+]}
+];
+var KEY="checklistMeiOficina_v1",estado={};
+function ler(){try{var s=localStorage.getItem(KEY);if(s)estado=JSON.parse(s)||{}}catch(e){estado={}}}
+function gravar(){try{localStorage.setItem(KEY,JSON.stringify(estado))}catch(e){}}
+function montar(){
+ var root=document.getElementById("root"),h="",id=0;
+ SECOES.forEach(function(s,si){
+  h+='<section><h2><span>'+(si+1)+'</span>'+s.t+'</h2>';
+  if(s.n)h+='<p class="nota">'+s.n+'</p>';
+  if(s.l)h+='<a class="link" href="'+s.l[1]+'" target="_blank" rel="noopener">'+s.l[0]+'</a>';
+  s.i.forEach(function(x){id++;h+='<label class="it"><input type="checkbox" data-id="'+id+'"><span class="t">'+x+'</span></label>'});
+  h+='</section>';
+ });
+ root.innerHTML=h;
+ var cx=root.querySelectorAll("input");
+ for(var i=0;i<cx.length;i++){(function(c){
+  c.checked=!!estado[c.getAttribute("data-id")];
+  c.addEventListener("change",function(){estado[c.getAttribute("data-id")]=c.checked;gravar();atualizar()});
+ })(cx[i])}
+ atualizar();
+}
+function atualizar(){
+ var cx=document.querySelectorAll("#root input"),f=0;
+ for(var i=0;i<cx.length;i++)if(cx[i].checked)f++;
+ document.getElementById("ptxt").textContent=f+" de "+cx.length+" concluídos";
+ document.getElementById("pbar").style.width=(cx.length?f*100/cx.length:0)+"%";
+ document.getElementById("parab").style.display=(cx.length&&f===cx.length)?"block":"none";
+}
+document.getElementById("rec").addEventListener("click",function(){
+ if(!confirm("Apagar todas as marcações e recomeçar?"))return;
+ estado={};gravar();var cx=document.querySelectorAll("#root input");
+ for(var i=0;i<cx.length;i++)cx[i].checked=false;atualizar();window.scrollTo(0,0);
+});
+document.getElementById("imp").addEventListener("click",function(){window.print()});
+ler();montar();
+</script>
+</body>
+</html>
