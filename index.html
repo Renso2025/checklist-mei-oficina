@@ -3,183 +3,363 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Checklist para abrir seu MEI</title>
+<title>Abertura do seu MEI | RenixAI</title>
+<meta name="robots" content="noindex">
 <style>
-:root{--azul:#0f4c5c;--azul2:#1b6b7e;--laranja:#e36414;--fundo:#f4f7f8;--card:#fff;--txt:#1d2b30;--mut:#5a6b72;--borda:#d5e0e3;--ok:#2e8b57;--aviso:#fff4e5}
+:root{--azul:#017CFA;--azul2:#012CA1;--prata:#B2BFCD;--claro:#EAF3FF;--fundo:#F5F9FF;--txt:#14233f;--mut:#566681;--borda:#c9d6e6;--erro:#c62828;--ok:#1b8a4b}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--fundo);color:var(--txt);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
-.wrap{max-width:720px;margin:0 auto;padding:0 16px 48px}
-header{background:var(--azul);color:#fff;padding:22px 16px 18px;border-bottom:5px solid var(--laranja)}
-header .in{max-width:720px;margin:0 auto}
-h1{margin:0;font-size:1.6rem;line-height:1.2}
-.sub{margin:4px 0 0;color:#ffd2b0;font-weight:600;font-size:1.05rem}
-.prog{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--borda);padding:10px 16px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
-.prog .in{max-width:720px;margin:0 auto}
-.prog strong{font-size:.98rem}
-.bar{height:12px;background:#e3ecee;border-radius:8px;overflow:hidden;margin-top:6px}
-.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--laranja),#f48c3c);transition:width .25s}
-.intro{margin:16px 0;color:var(--mut)}
-.tools{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
-button{font:inherit;font-weight:700;border-radius:10px;padding:12px 16px;border:2px solid var(--azul);background:#fff;color:var(--azul);cursor:pointer;min-height:48px}
-button.p{background:var(--azul);color:#fff}
-.aviso{background:var(--aviso);border:2px solid var(--laranja);border-radius:14px;padding:14px 16px;margin:16px 0}
-.aviso h2{margin:0 0 6px;font-size:1.15rem;color:#a64300}
-.aviso p{margin:6px 0}
-section{background:var(--card);border:1px solid var(--borda);border-radius:14px;margin:16px 0;padding:14px 12px}
-section h2{margin:0 0 4px;font-size:1.2rem;color:var(--azul)}
-section h2 span{display:inline-block;background:var(--laranja);color:#fff;border-radius:50%;width:28px;height:28px;text-align:center;line-height:28px;font-size:.95rem;margin-right:8px}
-.nota{color:var(--mut);font-size:.95rem;margin:4px 0 8px}
-label.it{display:flex;gap:12px;align-items:flex-start;padding:12px 6px;border-top:1px solid #edf2f3;cursor:pointer}
-label.it input{appearance:none;-webkit-appearance:none;flex:0 0 28px;width:28px;height:28px;border:3px solid var(--azul2);border-radius:8px;background:#fff;margin:2px 0 0;position:relative;cursor:pointer}
-label.it input:checked{background:var(--ok);border-color:var(--ok)}
-label.it input:checked::after{content:"";position:absolute;left:7px;top:2px;width:7px;height:14px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
-label.it .t{min-width:0;overflow-wrap:anywhere}
-label.it input:checked + .t{color:var(--mut)}
-.t b{color:var(--azul)}
-a{color:#0b5fa5;font-weight:600}
-.link{display:inline-block;margin:6px 0 2px;background:var(--laranja);color:#fff!important;text-decoration:none;padding:10px 14px;border-radius:10px}
-.fim{background:var(--azul);color:#fff;border-radius:14px;padding:16px;margin:16px 0}
-.fim h2{margin:0 0 6px;font-size:1.15rem}
-.fim p{margin:6px 0}
-.fonte{font-size:.85rem;color:var(--mut);margin-top:18px}
-.parabens{display:none;background:#e6f6ec;border:2px solid var(--ok);border-radius:12px;padding:12px;margin:12px 0;font-weight:700;color:#1d6b40}
-@media print{
- body{background:#fff;font-size:12pt}
- .prog,.tools,.link{display:none!important}
- header{background:#fff;color:#000;border-bottom:3px solid #000}
- .sub{color:#333}
- section,.aviso,.fim{break-inside:avoid;border:1px solid #888;background:#fff;color:#000}
- .fim h2,section h2{color:#000}
- label.it input{appearance:auto;-webkit-appearance:checkbox;width:16px;height:16px;border:1px solid #000;flex:0 0 16px}
- label.it input:checked::after{display:none}
- a{color:#000;font-weight:400}
-}
+body{margin:0;color:var(--txt);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden;background:linear-gradient(180deg,#dcecff 0,#eef5ff 360px,#f8fbff 100%);min-height:100vh}
+header{background:linear-gradient(135deg,#ffffff 0,#e3f0ff 55%,#cfe4ff 100%);border-bottom:4px solid var(--azul);padding:18px 16px 20px;text-align:center}
+header .in{max-width:640px;margin:0 auto}
+.logo{display:block;margin:0 auto 6px;width:175px;max-width:60%;height:auto}
+h1{margin:6px 0 0;font-size:1.7rem;line-height:1.2;color:var(--azul2)}
+.sub{margin:4px 0 0;color:var(--azul);font-weight:700;font-size:1.02rem}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px 40px}
+.intro{margin:18px 0 6px;font-size:1.05rem;color:var(--txt)}
+section{background:#fff;border:1px solid var(--borda);border-top:4px solid var(--prata);border-radius:16px;margin:16px 0;padding:16px 14px;box-shadow:0 2px 10px rgba(1,44,161,.06)}
+section>h2{margin:0 0 10px;font-size:1.18rem;color:var(--azul2);display:flex;align-items:center;gap:10px}
+section>h2 .n{flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--azul),var(--azul2));color:#fff;text-align:center;line-height:30px;font-size:.95rem}
+.dica{color:var(--mut);font-size:.92rem;margin:0 0 10px}
+.fld{margin:0 0 14px;min-width:0}
+.fld>label,legend{display:block;font-weight:700;margin:0 0 5px;font-size:.98rem}
+.opc{font-weight:400;color:var(--mut);font-size:.88rem}
+input[type=text],input[type=email],input[type=tel],input[type=number],select{width:100%;font:inherit;font-size:16px;min-height:50px;padding:10px 12px;border:2px solid var(--borda);border-radius:12px;background:#fff;color:var(--txt);appearance:none;-webkit-appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--azul) 50%),linear-gradient(135deg,var(--azul) 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 14px) 22px;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
+input:focus,select:focus{outline:none;border-color:var(--azul);box-shadow:0 0 0 3px rgba(1,124,250,.2)}
+input[readonly]{background:var(--claro);font-weight:600}
+.row{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.row.r3{grid-template-columns:1.4fr 1fr 1fr}
+.row .fld{margin-bottom:14px}
+fieldset{border:0;margin:0 0 14px;padding:0;min-width:0}
+.opt{display:flex;gap:12px;align-items:flex-start;min-height:48px;padding:10px 12px;margin:0 0 8px;border:2px solid var(--borda);border-radius:12px;cursor:pointer;background:#fff;font-weight:400}
+.opt input{flex:0 0 22px;width:22px;height:22px;margin:1px 0 0;accent-color:var(--azul)}
+.opt span{min-width:0;overflow-wrap:anywhere}
+.opt:has(input:checked){border-color:var(--azul);background:var(--claro)}
+.opt small{display:block;color:var(--mut)}
+.sn{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sn .opt{margin:0;justify-content:center}
+.perg{padding:12px 0;border:0}
+
+.perg legend{font-weight:600}
+.aviso{background:#fff7e0;border:2px solid #f0b429;border-radius:14px;padding:12px 14px;margin:0 0 14px;color:#5a4000}
+.aviso b{color:#7a4f00}
+.info{background:var(--claro);border:2px solid #b9d6fb;border-radius:14px;padding:12px 14px;margin:0 0 12px}
+.info ul{margin:6px 0 0;padding-left:20px}
+.info li{margin:4px 0}
+.est{color:var(--mut);font-size:.88rem}
+.resp{background:#f1f5fa;border-left:5px solid var(--prata);border-radius:10px;padding:12px 14px;margin:0 0 12px;color:var(--txt)}
+.erro{border-color:var(--erro)!important}
+.msg{display:none;background:#fdecec;border:2px solid var(--erro);color:#8e1b1b;border-radius:12px;padding:12px 14px;margin:12px 0;font-weight:600}
+.msg.on{display:block}
+.ok{display:none;background:#e6f6ec;border:2px solid var(--ok);color:#14663a;border-radius:12px;padding:12px 14px;margin:12px 0;font-weight:600}
+.ok.on{display:block}
+button{font:inherit;font-weight:700;border-radius:14px;min-height:54px;padding:12px 18px;cursor:pointer;width:100%;margin:0 0 10px;border:2px solid var(--azul)}
+.bp{background:linear-gradient(135deg,var(--azul),var(--azul2));color:#fff;border-color:var(--azul2);font-size:1.05rem}
+.bs{background:#fff;color:var(--azul2)}
+.cep{display:flex;gap:8px}
+.cep input{flex:1}
+.cep button{width:auto;min-height:50px;margin:0;padding:0 14px;border-radius:12px;white-space:nowrap}
+.hide{display:none!important}
+footer{text-align:center;color:var(--mut);font-size:.88rem;padding:6px 16px 30px;max-width:640px;margin:0 auto}
+footer b{color:var(--azul2)}
+@media(max-width:380px){.row,.row.r3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="in"><h1>Checklist para abrir seu MEI</h1><p class="sub">Oficina mecânica</p></div></header>
-<div class="prog"><div class="in"><strong id="ptxt">0 de 0 concluídos</strong><div class="bar" role="progressbar" aria-label="Progresso"><i id="pbar"></i></div></div></div>
+<header><div class="in">
+<img class="logo" src="logo.png" alt="RenixAI">
+<h1>Abertura do seu MEI</h1>
+<p class="sub">Formulário de dados | RenixAI</p>
+</div></header>
+
 <main class="wrap">
-<p class="intro">Toque nas caixinhas conforme for fazendo cada passo. Suas marcações ficam guardadas neste aparelho. Os valores e regras abaixo valem para 2026 e podem mudar: na dúvida, confira no Portal do Empreendedor.</p>
-<div class="tools"><button class="p" id="imp" type="button">Imprimir / salvar PDF</button><button id="rec" type="button">Recomeçar</button></div>
+<p class="intro">Preencha os dados abaixo para darmos entrada na abertura do MEI em janeiro de 2027. Leva uns 10 minutos. Se não souber alguma informação, deixe em branco e avise quando enviar.</p>
 
-<div class="aviso" role="note">
-<h2>Atenção: leia antes de começar</h2>
-<p>O MEI aberto no nome da esposa precisa <b>refletir a realidade</b>. Ela passa a ser a responsável legal pela empresa: dívidas, impostos e obrigações ficam no CPF dela.</p>
-<p>O ideal é que ela participe do negócio de verdade. Se o marido trabalha na oficina, existem formas corretas: ele pode ser o <b>empregado registrado</b> do MEI (o MEI pode ter 1 empregado), ou <b>cada um abrir o seu próprio MEI</b>, se os dois puderem.</p>
-<p>Antes de decidir, vale conversar com um <b>contador</b>. Muitas prefeituras e o Sebrae também orientam de graça.</p>
+<form id="f" novalidate autocomplete="off">
+
+<section data-t="1. Dados da titular (esposa)">
+<h2><span class="n">1</span>Dados da titular</h2>
+<p class="dica">A titular é a pessoa em nome de quem o MEI será aberto (a esposa).</p>
+<div class="fld"><label for="nome">Nome completo *</label><input type="text" id="nome" data-l="Nome completo" data-req autocomplete="off"></div>
+<div class="row">
+<div class="fld"><label for="cpf">CPF *</label><input type="text" id="cpf" data-l="CPF" data-req inputmode="numeric" placeholder="000.000.000-00" data-mask="cpf"></div>
+<div class="fld"><label for="nasc">Data de nascimento *</label><input type="text" id="nasc" data-l="Data de nascimento" data-req inputmode="numeric" placeholder="dd/mm/aaaa" data-mask="data"></div>
 </div>
-
-<div id="root"></div>
-
-<div class="parabens" id="parab">Parabéns! Você concluiu todos os itens.</div>
-
-<div class="fim">
-<h2>Dúvidas? Fale com quem te enviou este checklist</h2>
-<p>Se travar em algum passo, mande uma mensagem para a pessoa que te passou esta página. Diga em qual item você parou.</p>
+<div class="row r3">
+<div class="fld"><label for="rg">RG (número) *</label><input type="text" id="rg" data-l="RG número" data-req></div>
+<div class="fld"><label for="rgorg">Órgão *</label><input type="text" id="rgorg" data-l="RG órgão emissor" data-req placeholder="DETRAN"></div>
+<div class="fld"><label for="rguf">UF *</label><select id="rguf" data-l="RG UF" data-req data-uf></select></div>
 </div>
-<p class="fonte">Fontes consultadas: Portal do Empreendedor (gov.br/mei), Sebrae, Agência Brasil e Contabeis. Valores de 2026: salário mínimo R$ 1.621, DAS de R$ 82,05 (comércio), R$ 86,05 (serviços) ou R$ 87,05 (comércio e serviços). Este material é um guia simples e não substitui um contador.</p>
+<div class="fld"><label for="mae">Nome da mãe *</label><input type="text" id="mae" data-l="Nome da mãe" data-req></div>
+<div class="info"><b>Título de eleitor ou recibo do Imposto de Renda</b><br>O Portal pede um dos dois. Preencha o que tiver. Se já declarou Imposto de Renda, o número do recibo da última declaração serve.</div>
+<div class="fld"><label for="titulo">Número do título de eleitor <span class="opc">(um dos dois é obrigatório)</span></label><input type="text" id="titulo" data-l="Título de eleitor" inputmode="numeric" data-ou="eleitor"></div>
+<div class="fld"><label for="recibo">Número do recibo da última declaração de IR <span class="opc">(se declarou)</span></label><input type="text" id="recibo" data-l="Recibo do IR" inputmode="numeric" data-ou="eleitor"></div>
+<div class="fld"><label for="civil">Estado civil *</label>
+<select id="civil" data-l="Estado civil" data-req><option value="">Escolha</option><option>Solteira</option><option>Casada</option><option>União estável</option><option>Divorciada</option><option>Viúva</option><option>Separada</option></select></div>
+<div class="fld"><label for="tel">Telefone / WhatsApp *</label><input type="tel" id="tel" data-l="Telefone/WhatsApp" data-req inputmode="tel" placeholder="(00) 00000-0000" data-mask="tel"></div>
+<div class="fld"><label for="email">E-mail *</label><input type="email" id="email" data-l="E-mail" data-req inputmode="email" autocapitalize="none" placeholder="nome@email.com"></div>
+</section>
+
+<section data-t="2. Conta gov.br">
+<h2><span class="n">2</span>Conta gov.br</h2>
+<p class="dica">Para abrir o MEI é preciso ter conta gov.br nível prata ou ouro. Se for bronze, a gente explica como subir de nível.</p>
+<fieldset data-req data-l="Nível da conta gov.br" data-g="govbr"><legend>Qual o nível da conta gov.br dela? *</legend>
+<label class="opt"><input type="radio" name="govbr" value="Bronze"><span>Bronze</span></label>
+<label class="opt"><input type="radio" name="govbr" value="Prata"><span>Prata</span></label>
+<label class="opt"><input type="radio" name="govbr" value="Ouro"><span>Ouro</span></label>
+<label class="opt"><input type="radio" name="govbr" value="Não sei / não tem conta"><span>Não sei ou ainda não tem conta</span></label>
+</fieldset>
+<div class="aviso"><b>Não escreva sua senha aqui.</b> Combinamos o acesso com você na hora da abertura.</div>
+</section>
+
+<section data-t="3. Endereço residencial">
+<h2><span class="n">3</span>Endereço onde ela mora</h2>
+<div class="fld"><label for="rcep">CEP *</label><div class="cep"><input type="text" id="rcep" data-l="CEP" data-req inputmode="numeric" placeholder="00000-000" data-mask="cep"><button type="button" class="bs" data-cep="r">Buscar</button></div></div>
+<div class="fld"><label for="rrua">Rua / avenida *</label><input type="text" id="rrua" data-l="Rua" data-req></div>
+<div class="row">
+<div class="fld"><label for="rnum">Número *</label><input type="text" id="rnum" data-l="Número" data-req></div>
+<div class="fld"><label for="rcomp">Complemento <span class="opc">(opcional)</span></label><input type="text" id="rcomp" data-l="Complemento"></div>
+</div>
+<div class="fld"><label for="rbai">Bairro *</label><input type="text" id="rbai" data-l="Bairro" data-req></div>
+<div class="row">
+<div class="fld"><label for="rcid">Cidade *</label><input type="text" id="rcid" data-l="Cidade" data-req></div>
+<div class="fld"><label for="ruf">UF *</label><select id="ruf" data-l="UF" data-req data-uf></select></div>
+</div>
+</section>
+
+<section data-t="4. Endereço da oficina">
+<h2><span class="n">4</span>Endereço da oficina</h2>
+<fieldset data-req data-l="Endereço da oficina" data-g="mesmo"><legend>A oficina fica no mesmo endereço da casa dela? *</legend>
+<label class="opt"><input type="radio" name="mesmo" value="Sim, é o mesmo da residência"><span>Sim, é o mesmo da residência</span></label>
+<label class="opt"><input type="radio" name="mesmo" value="Não, é outro endereço"><span>Não, é outro endereço</span></label>
+</fieldset>
+<div id="ofic" class="hide">
+<div class="fld"><label for="ocep">CEP da oficina *</label><div class="cep"><input type="text" id="ocep" data-l="CEP da oficina" data-reqo inputmode="numeric" placeholder="00000-000" data-mask="cep"><button type="button" class="bs" data-cep="o">Buscar</button></div></div>
+<div class="fld"><label for="orua">Rua / avenida *</label><input type="text" id="orua" data-l="Rua da oficina" data-reqo></div>
+<div class="row">
+<div class="fld"><label for="onum">Número *</label><input type="text" id="onum" data-l="Número da oficina" data-reqo></div>
+<div class="fld"><label for="obai">Bairro *</label><input type="text" id="obai" data-l="Bairro da oficina" data-reqo></div>
+</div>
+<div class="row">
+<div class="fld"><label for="ocid">Cidade *</label><input type="text" id="ocid" data-l="Cidade da oficina" data-reqo></div>
+<div class="fld"><label for="ouf">UF *</label><select id="ouf" data-l="UF da oficina" data-reqo data-uf></select></div>
+</div>
+</div>
+<fieldset data-req data-l="O imóvel da oficina é" data-g="imovel"><legend>O imóvel da oficina é: *</legend>
+<label class="opt"><input type="radio" name="imovel" value="Próprio"><span>Próprio</span></label>
+<label class="opt"><input type="radio" name="imovel" value="Alugado"><span>Alugado</span></label>
+<label class="opt"><input type="radio" name="imovel" value="Cedido"><span>Cedido (emprestado)</span></label>
+</fieldset>
+<div class="fld"><label for="iptu">IPTU do imóvel está em nome de quem? <span class="opc">(opcional)</span></label><input type="text" id="iptu" data-l="IPTU em nome de"></div>
+</section>
+
+<section data-t="5. O negócio">
+<h2><span class="n">5</span>O negócio</h2>
+<div class="fld"><label for="fant">Nome fantasia desejado <span class="opc">(opcional)</span></label><input type="text" id="fant" data-l="Nome fantasia desejado" placeholder="Ex.: Auto Center Silva"></div>
+<div class="fld"><label for="princ">Atividade principal</label><input type="text" id="princ" data-l="Atividade principal" value="Mecânico(a) de veículos automotores (4520-0/01)" readonly></div>
+<fieldset data-l="Atividades secundárias" data-g="sec"><legend>Ela também vai fazer algum destes serviços? <span class="opc">(marque os que se aplicam)</span></legend>
+<p class="dica">São atividades que o MEI pode ter. Você pode marcar várias.</p>
+<label class="opt"><input type="checkbox" name="sec" value="Eletricista de automóveis (4520-0/03)"><span>Eletricista de automóveis</span></label>
+<label class="opt"><input type="checkbox" name="sec" value="Borracheiro (4520-0/06)"><span>Borracheiro</span></label>
+<label class="opt"><input type="checkbox" name="sec" value="Funileiro/lanterneiro (4520-0/02)"><span>Funileiro ou lanterneiro</span></label>
+<label class="opt"><input type="checkbox" name="sec" value="Pintor de automóveis (4520-0/02)"><span>Pintor de automóveis</span></label>
+<label class="opt"><input type="checkbox" name="sec" value="Lavador e polidor de veículos (4520-0/05)"><span>Lavador e polidor de veículos</span></label>
+<label class="opt"><input type="checkbox" name="sec" value="Instalador de acessórios automotivos (4520-0/07)"><span>Instalador e reparador de acessórios automotivos</span></label>
+<label class="opt"><input type="checkbox" name="sec" value="Capoteiro (4520-0/08)"><span>Capoteiro</span></label>
+<label class="opt"><input type="checkbox" name="sec" value="Mecânico de motocicletas (4543-9/00)"><span>Mecânico de motos</span></label>
+<label class="opt"><input type="checkbox" name="sec" value="Comerciante de peças e acessórios novos (4530-7/03)"><span>Vender peças e acessórios novos<small>Muda um pouco o valor da guia mensal (DAS)</small></span></label>
+<label class="opt"><input type="checkbox" name="sec" value="Comerciante de peças e acessórios usados (4530-7/04)"><span>Vender peças e acessórios usados</span></label>
+<label class="opt"><input type="checkbox" name="sec" value="Comerciante de pneus e câmaras de ar (4530-7/05)"><span>Vender pneus e câmaras de ar</span></label>
+</fieldset>
+<fieldset data-req data-l="Forma de atuação" data-g="atua"><legend>Forma de atuação *</legend>
+<label class="opt"><input type="radio" name="atua" value="Estabelecimento fixo"><span>Estabelecimento fixo (a oficina)</span></label>
+<label class="opt"><input type="radio" name="atua" value="Porta a porta / ambulante"><span>Porta a porta (atende no local do cliente)</span></label>
+<label class="opt"><input type="radio" name="atua" value="Outro"><span>Outro</span></label>
+</fieldset>
+<fieldset data-req data-l="Vai ter empregado" data-g="emp"><legend>Vai ter empregado? *</legend>
+<div class="sn"><label class="opt"><input type="radio" name="emp" value="Sim"><span>Sim</span></label><label class="opt"><input type="radio" name="emp" value="Não"><span>Não</span></label></div>
+</fieldset>
+<div class="fld"><label for="fat">Faturamento mensal estimado *</label>
+<select id="fat" data-l="Faturamento mensal estimado" data-req><option value="">Escolha</option><option>Até R$ 3.000</option><option>De R$ 3.000 a R$ 5.000</option><option>De R$ 5.000 a R$ 7.000</option><option>De R$ 7.000 a R$ 9.000</option><option>Acima de R$ 9.000</option><option>Ainda não sei</option></select></div>
+<div class="fld"><label for="cap">Capital social sugerido (R$)</label><input type="text" id="cap" data-l="Capital social" inputmode="decimal" placeholder="Ex.: 1.000,00"><p class="est" style="margin:4px 0 0">É o valor que ela diz ter colocado no negócio. Pode ser simbólico. Se não souber, deixe em branco.</p></div>
+</section>
+
+<section data-t="6. Perguntas importantes">
+<h2><span class="n">6</span>Perguntas importantes</h2>
+<p class="dica">Algumas situações podem impedir ou mudar a abertura do MEI. Responda com sinceridade, vamos conferir cada caso com você.</p>
+<fieldset class="perg" data-req data-l="Sócia ou administradora de outra empresa" data-g="i1"><legend>Ela é sócia ou administradora de outra empresa? *</legend><div class="sn"><label class="opt"><input type="radio" name="i1" value="Sim"><span>Sim</span></label><label class="opt"><input type="radio" name="i1" value="Não"><span>Não</span></label></div></fieldset>
+<fieldset class="perg" data-req data-l="Servidora pública" data-g="i2"><legend>Ela é servidora pública? *</legend><div class="sn"><label class="opt"><input type="radio" name="i2" value="Sim"><span>Sim</span></label><label class="opt"><input type="radio" name="i2" value="Não"><span>Não</span></label></div></fieldset>
+<fieldset class="perg" data-req data-l="Já teve MEI ou tem CNPJ" data-g="i3"><legend>Ela já teve MEI antes ou tem algum CNPJ? *</legend><div class="sn"><label class="opt"><input type="radio" name="i3" value="Sim"><span>Sim</span></label><label class="opt"><input type="radio" name="i3" value="Não"><span>Não</span></label></div></fieldset>
+<fieldset class="perg" data-req data-l="Recebe benefício" data-g="i4"><legend>Ela recebe algum benefício (Bolsa Família, BPC, seguro-desemprego, aposentadoria)? *</legend><div class="sn"><label class="opt"><input type="radio" name="i4" value="Sim"><span>Sim</span></label><label class="opt"><input type="radio" name="i4" value="Não"><span>Não</span></label></div></fieldset>
+<div class="fld hide" id="qual"><label for="benef">Qual benefício? <span class="opc">(opcional)</span></label><input type="text" id="benef" data-l="Qual benefício"></div>
+<fieldset class="perg" data-req data-l="Carteira assinada hoje" data-g="i5"><legend>Ela tem carteira assinada hoje? *</legend><div class="sn"><label class="opt"><input type="radio" name="i5" value="Sim"><span>Sim</span></label><label class="opt"><input type="radio" name="i5" value="Não"><span>Não</span></label></div></fieldset>
+</section>
+
+<section class="ref" data-t="">
+<h2><span class="n">i</span>O que vale para o MEI em 2027</h2>
+<div class="info">
+<b>Só para você saber, não precisa responder.</b>
+<ul>
+<li><b>Limite de faturamento por ano:</b> R$ 110 mil em 2027 (Lei Complementar 238/2026, de 21/10/2026). Em 2026 era R$ 81 mil. Vai a R$ 140 mil em 2028.</li>
+<li><b>Empregados:</b> a partir de 1º de janeiro de 2027, até 2 empregados (antes era 1), que ganhem um salário mínimo ou o piso da categoria.</li>
+<li><b>Guia mensal (DAS):</b> é 5% do salário mínimo, mais R$ 5 de ISS (serviços) e/ou R$ 1 de ICMS (comércio). Em 2026 é R$ 86,05 (serviços) e R$ 87,05 (comércio e serviços). Para 2027, com o mínimo previsto em R$ 1.743, fica perto de R$ 92,15 (serviços) e R$ 93,15 (comércio e serviços). <span class="est">Estimativa: valor de 2027 confirmado na abertura.</span></li>
+<li><b>Atenção:</b> o Governo ainda vai publicar o decreto do salário mínimo de 2027, por isso o valor exato da guia pode mudar um pouco.</li>
+</ul></div>
+<div class="aviso"><b>Um aviso com respeito:</b> a titular do MEI é quem responde legalmente pela empresa. Os impostos e as obrigações ficam no CPF dela. Por isso é importante que ela esteja de acordo e acompanhe tudo.</div>
+</section>
+
+<section data-t="Autorização">
+<h2><span class="n">&#10003;</span>Autorização</h2>
+<label class="opt" id="autbox"><input type="checkbox" id="aut"><span><b>Autorizo a RenixAI a usar estes dados somente para abrir o meu MEI. *</b></span></label>
+</section>
+
+<div class="msg" id="msg" role="alert"></div>
+<div class="ok" id="okm" role="status"></div>
+<button type="button" class="bp" id="bwa">Enviar respostas pelo WhatsApp</button>
+<button type="button" class="bs" id="bcp">Copiar respostas</button>
+<p class="est" style="text-align:center">Ao tocar em enviar, o WhatsApp abre com as respostas prontas. Você escolhe o contato e só então envia.</p>
+</form>
 </main>
+<footer><b>RenixAI</b> | Seus dados são usados apenas para a abertura do MEI.</footer>
 
 <script>
-var SECOES=[
-{t:"Antes de começar",n:"Confirme se a esposa pode ser MEI.",i:[
- "Ela tem <b>18 anos ou mais</b> (ou é menor emancipada).",
- "Ela <b>não é sócia, titular ou administradora</b> de outra empresa.",
- "Ela <b>não é servidora pública federal</b> em atividade (servidor estadual ou municipal depende da lei do local: confira).",
- "Entendemos que o <b>limite de faturamento é R$ 81 mil por ano</b> (média de R$ 6.750 por mês), somando todas as atividades.",
- "Sabemos que o MEI pode ter <b>no máximo 1 empregado</b>.",
- "Se ela recebe <b>Bolsa Família, BPC ou seguro-desemprego</b>, conferimos antes as regras do benefício. Ter MEI não corta o Bolsa Família automaticamente, mas a renda da família é reavaliada. Em outros benefícios (BPC, seguro-desemprego), abrir MEI pode afetar o pagamento.",
- "Se ela tem <b>carteira assinada</b>, em geral pode abrir MEI, mas conferimos se o contrato não proíbe outra atividade."
-]},
-{t:"Documentos e dados da esposa",n:"Deixe tudo separado antes de entrar no site.",i:[
- "<b>CPF</b> dela.",
- "<b>RG</b> (ou outro documento oficial com foto).",
- "<b>Título de eleitor</b> (número) <b>ou</b> o número do recibo da última declaração do Imposto de Renda, se ela declarou.",
- "<b>Endereço da oficina</b> completo (rua, número, bairro, CEP).",
- "<b>Endereço residencial</b> dela completo.",
- "<b>Telefone</b> celular dela, que receba mensagens.",
- "<b>E-mail</b> dela, que ela consiga abrir.",
- "<b>Conta gov.br</b> dela criada. Para abrir o MEI costuma ser pedido nível <b>prata ou ouro</b> (confira no Portal). Para subir de nível, use o app gov.br com reconhecimento facial."
-]},
-{t:"Escolha das atividades",n:"A principal é a que mais vai render. Confira o código exato no Portal do Empreendedor, pois a lista é atualizada.",i:[
- "<b>Principal:</b> Mecânico(a) de veículos (CNAE 4520-0/01), serviço.",
- "Se fizer: <b>Eletricista de automóveis</b> (4520-0/03).",
- "Se fizer: <b>Funileiro(a) / lanterneiro(a)</b> e <b>pintor(a) de automóveis</b> (4520-0/02).",
- "Se fizer: <b>Lavador(a) e polidor(a) de carro</b> (4520-0/05). Troca de óleo e lubrificação costumam ficar nesse grupo: confirme no Portal.",
- "Se fizer: <b>Borracheiro(a)</b> (4520-0/06).",
- "Se fizer: <b>Instalador(a) de acessórios automotivos</b> (4520-0/07) e <b>capoteiro(a)</b> (4520-0/08).",
- "Se vender: <b>comerciante de peças e acessórios</b> novos ou usados (4530-7/03 e 4530-7/04) e de pneus (4530-7/05). Vender peça é comércio.",
- "Conferi que o que pretendo fazer <b>está na lista do MEI</b>. O que não estiver (ex.: guincho, alinhamento de pneus), perguntar ao contador.",
- "Escolhi só as atividades que realmente vou fazer (1 principal e as demais secundárias)."
-]},
-{t:"Abrir no Portal do Empreendedor",n:"É de graça. Desconfie de quem cobrar para abrir MEI.",l:["Abrir o Portal do Empreendedor","https://www.gov.br/mei"],i:[
- "Entrei em <a href=\"https://www.gov.br/mei\" target=\"_blank\" rel=\"noopener\">gov.br/mei</a> e cliquei em <b>Quero ser MEI</b>.",
- "Entrei com a <b>conta gov.br da esposa</b> (CPF e senha).",
- "Conferi e preenchi os <b>dados pessoais</b> dela (CPF, RG, título ou recibo do IR, telefone, e-mail).",
- "Preenchi o <b>endereço da oficina</b> e o endereço residencial.",
- "Escolhi a <b>ocupação principal</b> e as <b>secundárias</b>.",
- "Li as declarações, confirmei e finalizei.",
- "Baixei e guardei o <b>CCMEI</b> (Certificado do MEI) em PDF. Nele estão o CNPJ e a inscrição."
-]},
-{t:"Depois de abrir",n:"Faça logo, nos primeiros dias.",i:[
- "Salvei o <b>CNPJ</b> e o <b>CCMEI</b> no celular e imprimi uma cópia.",
- "Perguntei na <b>prefeitura</b> (Itaguaí/RJ ou o município da oficina) se precisa de <b>alvará e licença de funcionamento</b> e quais as exigências do local (bombeiros, vigilância, meio ambiente).",
- "Abri uma <b>conta bancária PJ</b> (conta da empresa) para separar o dinheiro da oficina do dinheiro da casa.",
- "Aprendi a emitir <b>nota fiscal de serviço (NFS-e nacional)</b> pelo portal ou app da NFS-e. Para empresas ela é obrigatória; para pessoa física, emita se o cliente pedir. As regras podem endurecer em 2027: confirme com o contador.",
- "Vou pagar o <b>DAS todo mês</b>, até o dia 20. Em 2026: R$ 86,05 (serviços) ou R$ 87,05 (serviços e comércio). Paga-se mesmo em mês sem faturamento.",
- "Coloquei um <b>lembrete no celular</b> para o dia 20 de cada mês.",
- "Vou entregar a <b>declaração anual DASN-SIMEI até 31 de maio</b> de cada ano.",
- "Criei uma <b>planilha ou caderno</b> para anotar todo o faturamento do mês e guardar notas e recibos.",
- "Fico de olho: se o faturamento chegar perto de R$ 81 mil no ano, procurar o contador."
-]},
-{t:"Cuidados da oficina",n:"Oficina tem regras extras. Vale conferir com a prefeitura.",i:[
- "<b>Óleo usado</b> e filtros: guardar em recipiente fechado e entregar a coletor autorizado. Nunca jogar no ralo ou no chão.",
- "<b>Baterias, pneus, peças trocadas e embalagens</b>: levar a pontos de coleta ou devolver ao fornecedor. Guardar comprovante, se houver.",
- "Perguntei na prefeitura se a oficina precisa de <b>licença ambiental</b> ou outra autorização.",
- "A <b>placa, fachada, cartão e redes sociais</b> da oficina devem trazer o nome da empresa dela e o CNPJ.",
- "Uso <b>equipamentos de proteção</b> (luvas, óculos, calçado) e mantenho extintor e local organizados."
-]},
-{t:"Conversa com o contador",n:"Recomendado para quem nunca abriu empresa.",i:[
- "Vamos conversar com um <b>contador</b> sobre quem trabalha na oficina, como registrar o marido e o que é melhor para a família.",
- "Entendemos que o <b>CPF da esposa responde</b> pela empresa (impostos e dívidas)."
-]}
-];
-var KEY="checklistMeiOficina_v1",estado={};
-function ler(){try{var s=localStorage.getItem(KEY);if(s)estado=JSON.parse(s)||{}}catch(e){estado={}}}
-function gravar(){try{localStorage.setItem(KEY,JSON.stringify(estado))}catch(e){}}
-function montar(){
- var root=document.getElementById("root"),h="",id=0;
- SECOES.forEach(function(s,si){
-  h+='<section><h2><span>'+(si+1)+'</span>'+s.t+'</h2>';
-  if(s.n)h+='<p class="nota">'+s.n+'</p>';
-  if(s.l)h+='<a class="link" href="'+s.l[1]+'" target="_blank" rel="noopener">'+s.l[0]+'</a>';
-  s.i.forEach(function(x){id++;h+='<label class="it"><input type="checkbox" data-id="'+id+'"><span class="t">'+x+'</span></label>'});
-  h+='</section>';
- });
- root.innerHTML=h;
- var cx=root.querySelectorAll("input");
- for(var i=0;i<cx.length;i++){(function(c){
-  c.checked=!!estado[c.getAttribute("data-id")];
-  c.addEventListener("change",function(){estado[c.getAttribute("data-id")]=c.checked;gravar();atualizar()});
- })(cx[i])}
- atualizar();
-}
-function atualizar(){
- var cx=document.querySelectorAll("#root input"),f=0;
- for(var i=0;i<cx.length;i++)if(cx[i].checked)f++;
- document.getElementById("ptxt").textContent=f+" de "+cx.length+" concluídos";
- document.getElementById("pbar").style.width=(cx.length?f*100/cx.length:0)+"%";
- document.getElementById("parab").style.display=(cx.length&&f===cx.length)?"block":"none";
-}
-document.getElementById("rec").addEventListener("click",function(){
- if(!confirm("Apagar todas as marcações e recomeçar?"))return;
- estado={};gravar();var cx=document.querySelectorAll("#root input");
- for(var i=0;i<cx.length;i++)cx[i].checked=false;atualizar();window.scrollTo(0,0);
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var UFS="AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split(" ");
+$$("select[data-uf]").forEach(function(s){
+  s.innerHTML='<option value="">UF</option>'+UFS.map(function(u){return '<option>'+u+'</option>'}).join("");
 });
-document.getElementById("imp").addEventListener("click",function(){window.print()});
-ler();montar();
+var rjDefault=false;
+function digits(v){return v.replace(/\D/g,"")}
+var masks={
+  cpf:function(v){v=digits(v).slice(0,11);return v.replace(/(\d{3})(\d)/,"$1.$2").replace(/(\d{3})(\d)/,"$1.$2").replace(/(\d{3})(\d{1,2})$/,"$1-$2")},
+  cep:function(v){v=digits(v).slice(0,8);return v.replace(/(\d{5})(\d)/,"$1-$2")},
+  data:function(v){v=digits(v).slice(0,8);return v.replace(/(\d{2})(\d)/,"$1/$2").replace(/(\d{2})(\d)/,"$1/$2")},
+  tel:function(v){v=digits(v).slice(0,11);if(v.length>10)return v.replace(/(\d{2})(\d{5})(\d{1,4})/,"($1) $2-$3");if(v.length>6)return v.replace(/(\d{2})(\d{4})(\d{1,4})/,"($1) $2-$3");if(v.length>2)return v.replace(/(\d{2})(\d+)/,"($1) $2");return v}
+};
+$$("[data-mask]").forEach(function(i){
+  i.addEventListener("input",function(){i.value=masks[i.getAttribute("data-mask")](i.value)});
+});
+// campos extras
+$$('input[name="mesmo"]').forEach(function(r){r.addEventListener("change",function(){
+  var outro=$('input[name="mesmo"]:checked').value.indexOf("Não")===0;
+  $("#ofic").classList.toggle("hide",!outro);
+})});
+$$('input[name="i4"]').forEach(function(r){r.addEventListener("change",function(){
+  $("#qual").classList.toggle("hide",$('input[name="i4"]:checked').value!=="Sim");
+})});
+// CEP
+$$("[data-cep]").forEach(function(b){b.addEventListener("click",function(){
+  var p=b.getAttribute("data-cep");
+  var inp=$(p==="r"?"#rcep":"#ocep");var c=digits(inp.value);
+  if(c.length!==8){showMsg("Digite o CEP com 8 números para buscar, ou preencha o endereço na mão.");return}
+  b.textContent="Buscando...";
+  fetch("https://viacep.com.br/ws/"+c+"/json/").then(function(r){return r.json()}).then(function(d){
+    if(d&&!d.erro){
+      $(p==="r"?"#rrua":"#orua").value=d.logradouro||"";
+      $(p==="r"?"#rbai":"#obai").value=d.bairro||"";
+      $(p==="r"?"#rcid":"#ocid").value=d.localidade||"";
+      $(p==="r"?"#ruf":"#ouf").value=d.uf||"";
+      hideMsg();
+    }else showMsg("CEP não encontrado. Preencha o endereço na mão.");
+  }).catch(function(){showMsg("Não deu para buscar o CEP agora. Preencha o endereço na mão.")})
+  .then(function(){b.textContent="Buscar"});
+})});
+function showMsg(t){var m=$("#msg");m.textContent=t;m.classList.add("on");$("#okm").classList.remove("on")}
+function hideMsg(){$("#msg").classList.remove("on")}
+function showOk(t){var m=$("#okm");m.textContent=t;m.classList.add("on");hideMsg()}
+
+function validCPF(c){
+  c=digits(c);if(c.length!==11||/^(\d)\1+$/.test(c))return false;
+  for(var t=9;t<11;t++){var s=0;for(var i=0;i<t;i++)s+=+c[i]*(t+1-i);var d=(s*10)%11%10;if(d!==+c[t])return false}
+  return true;
+}
+function validate(){
+  var bad=[],first=null;
+  function flag(el,label){bad.push(label);el.classList.add("erro");if(!first)first=el}
+  $$(".erro").forEach(function(e){e.classList.remove("erro")});
+  $$("[data-req]").forEach(function(el){
+    if(el.tagName==="FIELDSET"){
+      var g=el.getAttribute("data-g");
+      if(!$('input[name="'+g+'"]:checked'))flag(el,el.getAttribute("data-l"));
+    }else if(!el.value.trim())flag(el,el.getAttribute("data-l"));
+  });
+  if(!$('input[name="mesmo"]:checked')||$('input[name="mesmo"]:checked').value.indexOf("Não")===0){
+    if($('input[name="mesmo"]:checked'))$$("[data-reqo]").forEach(function(el){if(!el.value.trim())flag(el,el.getAttribute("data-l"))});
+  }
+  if(!$("#titulo").value.trim()&&!$("#recibo").value.trim()){flag($("#titulo"),"Título de eleitor ou recibo do IR");$("#recibo").classList.add("erro")}
+  var cpf=$("#cpf");if(cpf.value&&!validCPF(cpf.value))flag(cpf,"CPF parece incorreto");
+  var em=$("#email");if(em.value&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value.trim()))flag(em,"E-mail parece incorreto");
+  var nasc=$("#nasc");if(nasc.value&&!/^\d{2}\/\d{2}\/\d{4}$/.test(nasc.value))flag(nasc,"Data de nascimento (dd/mm/aaaa)");
+  if(!$("#aut").checked)flag($("#autbox"),"Autorização");
+  if(bad.length){
+    var uniq=bad.filter(function(x,i){return bad.indexOf(x)===i});
+    showMsg("Falta preencher ou corrigir: "+uniq.join("; ")+".");
+    if(first&&first.scrollIntoView)first.scrollIntoView({behavior:"smooth",block:"center"});
+    return false;
+  }
+  hideMsg();return true;
+}
+function val(el){return (el.value||"").trim()}
+function build(){
+  var L=[];
+  L.push("*ABERTURA DO MEI | RenixAI*");
+  L.push("MEI da oficina mecânica, no nome da esposa. Abertura prevista: janeiro de 2027.");
+  $$("section[data-t]").forEach(function(sec){
+    var t=sec.getAttribute("data-t");if(!t)return;
+    var lines=[];
+    if(t==="Autorização"){L.push("");L.push("*Autorização*");L.push("Autorizo a RenixAI a usar estes dados somente para abrir o meu MEI: "+($("#aut").checked?"SIM":"NÃO"));return}
+    $$("input[data-l],select[data-l]",sec).forEach(function(el){
+      if(el.closest(".hide"))return;
+      var v=val(el);if(!v)return;
+      if(el.getAttribute("data-mask")==="cpf"||true)lines.push(el.getAttribute("data-l")+": "+v);
+    });
+    $$("fieldset[data-g]",sec).forEach(function(fs){
+      var g=fs.getAttribute("data-g");
+      var ch=$$('input[name="'+g+'"]:checked',fs).map(function(x){return x.value});
+      if(!ch.length&&g!=="sec")return;
+      if(g==="sec"){lines.push("Atividades secundárias: "+(ch.length?ch.join("; "):"nenhuma"));return}
+      lines.push(fs.getAttribute("data-l")+": "+ch.join("; "));
+    });
+    if(t.indexOf("4.")===0&&$('input[name="mesmo"]:checked')&&$('input[name="mesmo"]:checked').value.indexOf("Sim")===0)lines.push("Obs.: oficina no mesmo endereço da residência");
+    L.push("");L.push("*"+t+"*");
+    lines.forEach(function(x){L.push(x)});
+  });
+  L.push("");
+  L.push("Atividade principal sugerida e conferida pelo prestador no Portal do Empreendedor.");
+  return L.join("\n");
+}
+$("#bwa").addEventListener("click",function(){
+  if(!validate())return;
+  var url="https://wa.me/?text="+encodeURIComponent(build());
+  var w=null;try{w=window.open(url,"_blank")}catch(e){}
+  if(!w){try{window.location.href=url}catch(e){}}
+  showOk("Abrimos o WhatsApp. Escolha o contato da RenixAI e toque em enviar.");
+});
+function copiar(t){
+  function fb(){
+    var ta=document.createElement("textarea");ta.value=t;ta.setAttribute("readonly","");
+    ta.style.position="fixed";ta.style.top="0";ta.style.left="-9999px";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.focus();ta.select();ta.setSelectionRange(0,t.length);
+    var ok=false;try{ok=document.execCommand("copy")}catch(e){}
+    document.body.removeChild(ta);return ok;
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText&&window.isSecureContext){
+    return navigator.clipboard.writeText(t).then(function(){return true},function(){return fb()});
+  }
+  return Promise.resolve(fb());
+}
+$("#bcp").addEventListener("click",function(){
+  if(!validate())return;
+  copiar(build()).then(function(ok){
+    if(ok)showOk("Respostas copiadas. Cole na conversa com a RenixAI.");
+    else showMsg("Não consegui copiar. Use o botão do WhatsApp.");
+  });
+});
+})();
 </script>
 </body>
 </html>
