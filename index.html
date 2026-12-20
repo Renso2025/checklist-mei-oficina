@@ -218,7 +218,7 @@ footer b{color:var(--azul2)}
 <div class="ok" id="okm" role="status"></div>
 <button type="button" class="bp" id="bwa">Enviar respostas pelo WhatsApp</button>
 <button type="button" class="bs" id="bcp">Copiar respostas</button>
-<p class="est" style="text-align:center">Ao tocar em enviar, o WhatsApp abre com as respostas prontas. Você escolhe o contato e só então envia.</p>
+<p class="est" style="text-align:center">Ao tocar em enviar, o WhatsApp abre já na conversa com a RenixAI (Renato), com as respostas prontas. É só conferir e enviar.</p>
 </form>
 </main>
 <footer><b>RenixAI</b> | Seus dados são usados apenas para a abertura do MEI.</footer>
@@ -334,10 +334,10 @@ function build(){
 }
 $("#bwa").addEventListener("click",function(){
   if(!validate())return;
-  var url="https://wa.me/?text="+encodeURIComponent(build());
+  var url="https://wa.me/5521991996227?text="+encodeURIComponent(build());
   var w=null;try{w=window.open(url,"_blank")}catch(e){}
   if(!w){try{window.location.href=url}catch(e){}}
-  showOk("Abrimos o WhatsApp. Escolha o contato da RenixAI e toque em enviar.");
+  showOk("Abrimos o WhatsApp na conversa com a RenixAI. Confira e toque em enviar.");
 });
 function copiar(t){
   function fb(){
